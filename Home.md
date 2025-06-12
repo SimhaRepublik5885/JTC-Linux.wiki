@@ -1,4 +1,4 @@
-Welcome to the JTC-Linux wiki!
+Welcome to my Linux wiki!
 
 ## INTRODUCTION
 | | |
