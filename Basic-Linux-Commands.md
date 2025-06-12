@@ -45,3 +45,17 @@ ps | Display current active processes
 ps aux | Detailed process output
 kill pid | Kill process with Process ID (pid)
 killall _proc_name_ | Kill all processes name proc_name
+
+| SYSTEM INFO COMMAND | DESCRIPTION |
+| ----- | ----- |
+date | Show current date/time
+uptime | Show uptime
+whoami | Show who you're logged in as
+w | Show who is online
+cat /proc/cpuinfo | Show CPU info
+cat /proc/meminfo | Show memory info
+df | Show disk usage
+free | Show memory & swap memory usage
+du | Show directory space usage
+du -sh | Display readable size in GB
+uname -a | Show kernel config
