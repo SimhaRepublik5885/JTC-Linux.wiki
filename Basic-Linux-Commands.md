@@ -1,3 +1,5 @@
+<details>
+<summary>Linux File & Navigation</summary>
 
 | FILE / NAVIGATION COMMAND | DESCRIPTION |
 | ----- | ----- |
@@ -23,9 +25,14 @@ cat _file_name_ | Display contents of file
 cat > _file_name_ | Write contents into file
 cat >> _file_name_ | Append contents into file
 tail -f _file_name_ | Display contents of file as it grows
+</details>
+
+<details>
+<summary>Linux Networking</summary>
 
 | NETWORK COMMAND | DESCRIPTION |
 | ----- | ----- |
+ifconfig | Display IP config
 ping _host_ | Ping
 whois _domain_name_ | Whois
 dig _domain_name_ | Get domain DNS
@@ -38,6 +45,19 @@ wget -c _file_name_ | Continue stopped download
 wget -r _url_ | Download files from url
 curl _url_ | Display webpage from url
 curl -o _jtcpage.html_ url | Write page to jtcpage.html
+</details>
+
+<details>
+<summary>Linux Permissions</summary>
+
+| PERMISSION COMMAND | DESCRIPTION |
+| ----- | ----- |
+chmod | Change permission - 4 = r(read) / 2 = w(write) / 1 = x(execute) / 777 = full permission
+sudo | Change user privilege
+</details>
+
+<details>
+<summary>Linux Processes</summary>
 
 | PROCESS COMMAND | DESCRIPTION |
 | ----- | ----- |
@@ -45,6 +65,10 @@ ps | Display current active processes
 ps aux | Detailed process output
 kill pid | Kill process with Process ID (pid)
 killall _proc_name_ | Kill all processes name proc_name
+</details>
+
+<details>
+<summary>Linux System Info</summary>
 
 | SYSTEM INFO COMMAND | DESCRIPTION |
 | ----- | ----- |
@@ -59,3 +83,4 @@ free | Show memory & swap memory usage
 du | Show directory space usage
 du -sh | Display readable size in GB
 uname -a | Show kernel config
+</details>
